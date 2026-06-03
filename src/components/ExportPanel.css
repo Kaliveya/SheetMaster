@@ -1,0 +1,44 @@
+.export-panel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.export-label {
+  font-size: 14px;
+  color: #555;
+}
+
+.btn-export {
+  padding: 7px 20px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.15s, transform 0.1s;
+  color: #fff;
+}
+.btn-export:hover:not(:disabled) {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+.btn-export:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.btn-export.excel  { background: #1d6f42; }
+.btn-export.word   { background: #2b579a; }
+.btn-export.html   { background: #e44d26; }
+.btn-export.pdf    { background: #c0392b; }
+.btn-export.copy   { background: #555; }
+.btn-export.copy.copied { background: #2e7d32; }
+
+.export-sep {
+  width: 1px;
+  height: 22px;
+  background: #ddd;
+  flex-shrink: 0;
+}
